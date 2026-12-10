@@ -11,3 +11,10 @@
 .excel-image-link:hover img{transform:scale(1.015)}
 .excel-conclusion{margin:17px 0 0;color:#c1cbd2;font-size:12px;line-height:1.9}
 @media(max-width:760px){.excel-gallery{grid-template-columns:1fr}.excel-card{padding:16px}}
+
+/* Full statistical tables: all indicators are displayed in a single vertical list. */
+.excel-gallery{grid-template-columns:1fr;gap:18px}
+.excel-card .table-wrap{overflow-x:auto;border:1px solid var(--line)}
+.excel-card .data-table{min-width:920px}
+.excel-card .data-table th,.excel-card .data-table td{white-space:nowrap}
+.excel-card .excel-conclusion{margin-top:17px}
